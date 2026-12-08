@@ -1,41 +1,45 @@
 # Abdur Rahman
 
 <p align="center">
-  <img src="./abdurrahman.png" alt="Abdur Rahman" width="180">
+  <img src="./abdurrahman.png" alt="Abdur Rahman" width="100%">
 </p>
 
-**🧠 AI/ML Researcher · ⚙️ FDE-Minded Full Stack Engineer · 📈 Growth Professional**
+**🧠 AI/ML Researcher · ⚙️ Forward-Deployed Engineer · 📈 Digital Marketing & Advertising**
 
-I explore applied AI and build practical software around real-world needs. I enjoy connecting research, product thinking, and engineering to turn ideas into useful experiences.
+✨ 2-3– years of professional experience building AI-powered products, full-stack applications, and digital growth campaigns.
 
-## Focus
+## 🧠 AI/ML & AI Engineering
 
-- Applied AI and machine learning
-- Forward-deployed engineering and product-minded problem solving
-- Full-stack web application development
-- Growth, experimentation, and continuous learning
+`Machine Learning` · `Deep Learning` · `NLP` · `LLM Applications` · `RAG` · `Model Evaluation` · `Fine-Tuning` · `Inference & Deployment`
 
-## Connect
+🐍 **Core:** Python · AI system design · data preparation · model integration
 
-[LinkedIn](https://www.linkedin.com/in/arswe) · [Email](mailto:abdurrahmansoftw@gmail.com) · [WhatsApp](https://wa.me/message/EFNBCQZZPD4TK1) · [Instagram](https://www.instagram.com/arswe/) · [Threads](https://www.threads.net/@arswe)
+## ⚙️ Full-Stack & Forward Deployment
 
-## Technologies
+`Product Discovery` · `System Design` · `API Integration` · `End-to-End Delivery` · `Production Applications`
 
-- **Languages:** JavaScript, TypeScript, Java, Python
-- **Frontend:** HTML, CSS, React, Next.js, Angular
-- **UI:** Radix UI, DaisyUI, MUI, Tailwind CSS
-- **Backend and data:** Node.js, Express, Spring, Prisma, Redux, GraphQL
-- **Cloud and databases:** AWS, PostgreSQL, MySQL, MongoDB
+💻 **Languages:** JavaScript · TypeScript · Python · <br>
+🧩 **Frameworks:** React · Next.js · FastAPI · Express ·<br>
+🔌 **Application tools:** GraphQL · Prisma · Redux<br>
+☁️ **Cloud & data:** AWS · PostgreSQL · MySQL · MongoDB<br>
+🎨 **UI:** HTML · CSS · Tailwind CSS · Radix UI · DaisyUI · MUI
 
-## Projects
+## 📈 Digital Marketing & Advertising
 
-| Project | Description | Context |
-| --- | --- | --- |
-| [Helpdesk](https://helpdesk-ecru.vercel.app) | Helpdesk app that summarizes submitted issues. | Practice project |
-| [TSX Games](https://tsxgames.vercel.app) | Discover video games to play. | Practice project |
-| [Chat Application](https://chatapp-jx8l.onrender.com/) | Chat and collaboration for university students and faculty. | University project |
-| [Applicant Tracking System](https://arwithlpd.netlify.app) | Manage candidates through the hiring process. | Personal project |
+🎯 **Focus:** Digital marketing · paid advertising · campaign strategy & optimization<br>
+🧪 **Growth:** Audience and creative testing · conversion tracking · performance analytics · experimentation
+
+## 📫 Connect
+
+💼 [LinkedIn](https://www.linkedin.com/in/arswe) · ✉️ [Email](mailto:abdurrahmansoftw@gmail.com) · 💬 [WhatsApp](https://wa.me/message/EFNBCQZZPD4TK1) · 📸 [Instagram](https://www.instagram.com/arswe/) · 🧵 [Threads](https://www.threads.net/@arswe)
+
+## 🚀 Projects
+
+- 🎫 **[Helpdesk](https://helpdesk-ecru.vercel.app)** — Summarizes submitted support issues.
+- 🎮 **[TSX Games](https://tsxgames.vercel.app)** — Discover video games to play.
+- 💬 **[Chat Application](https://chatapp-jx8l.onrender.com/)** — Chat and collaboration for university students and faculty.
+- 👥 **[Applicant Tracking System](https://arwithlpd.netlify.app)** — Manage candidates through the hiring process.
 
 ---
 
-Always learning, building, and looking for meaningful problems to solve.
+🌱 Always learning, building, and exploring meaningful problems.
