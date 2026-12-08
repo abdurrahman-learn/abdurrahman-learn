@@ -4,23 +4,24 @@
   <img src="./abdurrahman.png" alt="Abdur Rahman" width="100%">
 </p>
 
-**🧠 AI/ML Researcher · ⚙️ Forward-Deployed Engineer · 📈 Digital Marketing & Advertising**
+**🧠 AI/ML Researcher · ⚙️ Forward-Deployed Engineer**
 
-✨ 2-3– years of professional experience building AI-powered products, full-stack applications, and digital growth campaigns.
+✨ 2–3 years of professional experience building AI-powered products, full-stack applications, and digital growth campaigns.
 
-## 🧠 AI/ML & AI Engineering
+## 🚀 Core Stack
 
-`Machine Learning` · `Deep Learning` · `NLP` · `LLM Applications` · `RAG` · `Model Evaluation` · `Fine-Tuning` · `Inference & Deployment`
+### 🧠 AI/ML Research & Engineering
 
-🐍 **Core:** Python · AI system design · data preparation · model integration
+🧠 **Focus:** Machine learning · Deep learning · NLP · LLM applications · RAG<br>
+🛠️ **Engineering:** Model evaluation · fine-tuning · inference & deployment · AI system design · data preparation · model integration<br>
+🐍 **Language:** Python
 
-## ⚙️ Full-Stack & Forward Deployment
+### ⚙️ Forward-Deployed & Full-Stack Engineering
 
-`Product Discovery` · `System Design` · `API Integration` · `End-to-End Delivery` · `Production Applications`
-
-💻 **Languages:** JavaScript · TypeScript · Python · <br>
-🧩 **Frameworks:** React · Next.js · FastAPI · Express ·<br>
-🔌 **Application tools:** GraphQL · Prisma · Redux<br>
+🚀 **Delivery:** Product discovery · system design · API integration · end-to-end delivery · production applications<br>
+💻 **Languages:** JavaScript · TypeScript · Python<br>
+🧩 **Frameworks:** React · Next.js · FastAPI · Express<br>
+🔗 **Application tools:** GraphQL · Prisma · Redux<br>
 ☁️ **Cloud & data:** AWS · PostgreSQL · MySQL · MongoDB<br>
 🎨 **UI:** HTML · CSS · Tailwind CSS · Radix UI · DaisyUI · MUI
 
